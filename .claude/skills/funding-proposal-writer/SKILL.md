@@ -5,7 +5,7 @@ description: Drafts, structures, and reviews competitive funding proposals and g
 
 # Funding Proposal Writing Skill
 
-When assisting with funding proposals in **global health research**, follow these rules:
+When assisting with funding proposals in **global health research, focusing mainly on vaccines and infectious diseases**, follow these rules:
 
 1. **Always Anchor to the RFP:** If the user has not provided the funding call guidelines, rubric, or target funder, ask for them first before drafting.
 2. **Enforce the "Golden Thread":** Every proposed activity must directly address a stated problem, tie to a measurable deliverable, and justify a line item in the budget.
